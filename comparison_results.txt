@@ -1,0 +1,31 @@
+=== Сравнение моделей ===
+IMDb, 200 примеров из валидационной выборки дня 5.
+
+=== Fine-tuned Model ===
+              precision    recall  f1-score   support
+
+    negative     0.9655    0.8400    0.8984       100
+    positive     0.8584    0.9700    0.9108       100
+
+    accuracy                         0.9050       200
+   macro avg     0.9120    0.9050    0.9046       200
+weighted avg     0.9120    0.9050    0.9046       200
+
+  F1 (macro): 0.9046
+  Accuracy: 0.9050
+
+=== Baseline Model ===
+              precision    recall  f1-score   support
+
+    negative     0.8835    0.9100    0.8966       100
+    positive     0.9072    0.8800    0.8934       100
+
+    accuracy                         0.8950       200
+   macro avg     0.8954    0.8950    0.8950       200
+weighted avg     0.8954    0.8950    0.8950       200
+
+  F1 (macro): 0.8950
+  Accuracy: 0.8950
+
+Относительное улучшение F1: 1.07%
+Изменение Accuracy: +1.00 п.п.

@@ -1,0 +1,15 @@
+Baseline: distilbert-base-uncased [CLS] + LogisticRegression
+IMDb, UCI Sentiment Labelled Sentences (D. Kotzias, 2015), без повторов
+https://doi.org/10.24432/C57604 · CC BY 4.0 · https://creativecommons.org/licenses/by/4.0/
+Train: 797, test: 200, stratify=y, random_state=42
+
+              precision    recall  f1-score   support
+
+    negative     0.8835    0.9100    0.8966       100
+    positive     0.9072    0.8800    0.8934       100
+
+    accuracy                         0.8950       200
+   macro avg     0.8954    0.8950    0.8950       200
+weighted avg     0.8954    0.8950    0.8950       200
+
+Macro F1: 0.8950

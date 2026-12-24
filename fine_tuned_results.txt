@@ -1,0 +1,7 @@
+Final Validation F1: 0.9046
+Final Validation Accuracy: 0.9050
+
+distilbert-base-uncased | IMDb | Train: 797, validation: 200
+Epoch 1/3 | Train Loss: 0.5970 | Val Accuracy: 0.8900 | Val Macro F1: 0.8900
+Epoch 2/3 | Train Loss: 0.1959 | Val Accuracy: 0.9000 | Val Macro F1: 0.9000
+Epoch 3/3 | Train Loss: 0.0669 | Val Accuracy: 0.9050 | Val Macro F1: 0.9046

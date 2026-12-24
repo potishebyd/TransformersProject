@@ -1,0 +1,81 @@
+=== АНАЛИЗ ОШИБОК ===
+DistilBERT после дообучения · IMDb · валидация дня 5 · 200 примеров
+0 — отрицательный отзыв, 1 — положительный.
+Всего ошибок: 19
+False Positives: 16
+False Negatives: 3
+
+=== НАБЛЮДЕНИЯ ===
+Положительных прогнозов: 113. Положительных по разметке: 100.
+Средняя длина ошибочных текстов: 93.5 символа.
+Средняя длина всех текстов: 83.7 символа.
+Частота ошибок по наличию слов not, never, no и сокращений с n't:
+  С отрицанием: 9 из 42 (21.4%).
+  Без него: 10 из 158 (6.3%).
+Это наблюдение на одной выборке. По нему нельзя установить причину ошибки.
+Ошибок с уверенностью модели от 90%: 8.
+
+=== FALSE POSITIVES (16) ===
+
+Текст: The film lacks any real scares or tension & some of the medical terminology used throughout is a bit iffy to say the least & I say that as an insulin dependant diabetic myself.
+Истинный класс: 0, предсказан: 1, уверенность: 78.78%
+
+Текст: If you see it, you should probably just leave it on the shelf.
+Истинный класс: 0, предсказан: 1, уверенность: 80.97%
+
+Текст: The script looks as if only a rough draft was written and shooting began before a finished script was completed.
+Истинный класс: 0, предсказан: 1, уверенность: 65.51%
+
+Текст: It probably would have been better if the director hadn't spent most of the movie showcasing his own art work, which really isn't that noteworthy.
+Истинный класс: 0, предсказан: 1, уверенность: 87.55%
+
+Текст: I'm glad this pretentious piece of s*** didn't do as planned by the Dodge stratus Big Shots... It's gonna help movie makers who aren't in the very restrained "movie business" of Québec.
+Истинный класс: 0, предсказан: 1, уверенность: 98.47%
+
+Текст: I wasn't expecting Oscar material, but this?
+Истинный класс: 0, предсказан: 1, уверенность: 79.03%
+
+Текст: The only consistent thread holding the series together were the amazing performances of Leni Parker and Anita LaSelva as the two Taelons in quiet idealogical conflict.
+Истинный класс: 0, предсказан: 1, уверенность: 99.41%
+
+Текст: You can find better movies at youtube.
+Истинный класс: 0, предсказан: 1, уверенность: 99.09%
+Слово better относится к другим фильмам. Сравнение критикует этот фильм.
+
+Текст: The characters were very 'stagey' and the storyline was a lot like a stage farce.
+Истинный класс: 0, предсказан: 1, уверенность: 99.14%
+
+Текст: A Lassie movie which should have been "put to sleep".... FOREVER.
+Истинный класс: 0, предсказан: 1, уверенность: 97.83%
+
+Текст: Not a pleasant voyage of self-discovery.
+Истинный класс: 0, предсказан: 1, уверенность: 61.69%
+
+Текст: The lead man is charisma-free.
+Истинный класс: 0, предсказан: 1, уверенность: 97.12%
+
+Текст: This was reflected not only in the cast, but also in the below-par script, which borrowed much from the earlier classic.
+Истинный класс: 0, предсказан: 1, уверенность: 95.63%
+
+Текст: At around 4 pm I bought it, at around 8pm I started to watch, at around 8.15pm I fast forwarded the remaining film to see if there was anything left watchable for a human being with a brain... but there wasn't.
+Истинный класс: 0, предсказан: 1, уверенность: 52.90%
+
+Текст: Glad I didn't pay to see it.
+Истинный класс: 0, предсказан: 1, уверенность: 94.87%
+Автор рад, что не заплатил за просмотр. Это косвенная критика фильма.
+
+Текст: About ten minutes into this film I started having second thoughts.
+Истинный класс: 0, предсказан: 1, уверенность: 58.43%
+
+=== FALSE NEGATIVES (3) ===
+
+Текст: " In fact, it's hard to remember that the part of Ray Charles is being acted, and not played by the man himself.
+Истинный класс: 1, предсказан: 0, уверенность: 71.71%
+
+Текст: Predictable, but not a bad watch.
+Истинный класс: 1, предсказан: 0, уверенность: 69.01%
+После but автор смягчает критику оборотом not a bad watch.
+
+Текст: A world better than 95% of the garbage in the theatres today.
+Истинный класс: 1, предсказан: 0, уверенность: 85.96%
+Слово garbage относится к другим фильмам. Сам фильм автор хвалит.
